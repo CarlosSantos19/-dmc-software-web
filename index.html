@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DMC Software | Desarrollo de software en Bogotá</title>
+  <meta name="description" content="DMC SOFTWARE S.A.S. — desarrollo de software a la medida, aplicaciones web y móviles, integraciones, nube y soporte en Bogotá.">
+  <meta name="theme-color" content="#060B14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="DMC Software, inicio">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <b>DMC</b><span class="brand-sub">SOFTWARE</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#equipo">Equipo</a>
+      <a class="btn btn-primary nav-cta" href="#contacto">Cotizar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <canvas id="red" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="status"><span class="dot"></span>sistemas en línea · Bogotá D.C.</p>
+        <h1>Construimos el <span class="glow">software</span> que mueve tu empresa.</h1>
+        <p class="lead">Desarrollo a la medida, aplicaciones web y móviles, integraciones y nube. Código limpio, entregas por etapas y soporte local.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contacto">Iniciar proyecto <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+        </div>
+        <dl class="metrics">
+          <div><dt>uptime objetivo</dt><dd>99,9%</dd></div>
+          <div><dt>entregas</dt><dd>cada 2 sem.</dd></div>
+          <div><dt>código</dt><dd>100% tuyo</dd></div>
+        </dl>
+      </div>
+      <div class="term" aria-label="Consola de ejemplo mostrando el despliegue de un sistema a producción">
+        <div class="term-bar"><i></i><i></i><i></i><span>dmc@bogota:~/proyectos/inventario</span></div>
+        <pre id="term-out"><span class="t-dim">$</span> git push origin main
+<span class="t-dim">→</span> pruebas automáticas ........ <span class="t-ok">48/48 ok</span>
+<span class="t-dim">→</span> compilando frontend ........ <span class="t-ok">listo</span>
+<span class="t-dim">→</span> migraciones de base de datos <span class="t-ok">aplicadas</span>
+<span class="t-dim">$</span> dmc deploy <span class="t-key">--entorno</span> produccion
+<span class="t-ok">✔</span> versión 1.4.0 publicada
+<span class="t-ok">✔</span> copia de seguridad creada
+<span class="t-dim"># el cliente ya puede usar la nueva versión</span>
+<span class="t-dim">$</span> <span class="cursor"></span></pre>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="Tecnologías con las que trabajamos">
+    <div class="ticker-track">
+      <span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>PHP</span><span>Laravel</span><span>Python</span><span>Flutter</span><span>MySQL</span><span>PostgreSQL</span><span>Docker</span><span>AWS</span><span>Git</span><span>APIs REST</span>
+      <span aria-hidden="true">JavaScript</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">React</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">PHP</span><span aria-hidden="true">Laravel</span><span aria-hidden="true">Python</span><span aria-hidden="true">Flutter</span><span aria-hidden="true">MySQL</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Docker</span><span aria-hidden="true">AWS</span><span aria-hidden="true">Git</span><span aria-hidden="true">APIs REST</span>
+    </div>
+  </div>
+
+  <section class="block" id="servicios">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">// servicios</p>
+        <h2>Lo que hacemos por tu empresa</h2>
+        <p>Desde una página web hasta el sistema que maneja tu inventario, tu facturación o tus clientes. Tomamos el proyecto completo o la parte que necesites.</p>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <span class="code">01 · web</span>
+          <h3>Desarrollo web</h3>
+          <p>Sitios corporativos, tiendas en línea y aplicaciones web rápidas, seguras y fáciles de administrar.</p>
+          <ul><li>Páginas corporativas y landing pages</li><li>Tiendas virtuales con pagos en línea</li><li>Portales para clientes</li></ul>
+        </article>
+        <article class="svc">
+          <span class="code">02 · mobile</span>
+          <h3>Aplicaciones móviles</h3>
+          <p>Apps para Android y iOS conectadas a tus sistemas, para tus clientes o tu equipo de campo.</p>
+          <ul><li>Apps de pedidos y domicilios</li><li>Apps para vendedores y técnicos</li><li>Publicación en tiendas</li></ul>
+        </article>
+        <article class="svc">
+          <span class="code">03 · erp</span>
+          <h3>Software a la medida</h3>
+          <p>Sistemas hechos para tu forma de trabajar: inventarios, ventas, citas, cartera y reportes.</p>
+          <ul><li>Sistemas de inventario y ventas</li><li>CRM y seguimiento de clientes</li><li>Tableros e informes</li></ul>
+        </article>
+        <article class="svc">
+          <span class="code">04 · api</span>
+          <h3>Integraciones y automatización</h3>
+          <p>Conectamos tus herramientas para que la información no se digite dos veces.</p>
+          <ul><li>Facturación electrónica y pasarelas de pago</li><li>Integración con WhatsApp y correo</li><li>Automatización de procesos</li></ul>
+        </article>
+        <article class="svc">
+          <span class="code">05 · ops</span>
+          <h3>Soporte y mantenimiento</h3>
+          <p>Mantenemos tu software actualizado, seguro y funcionando, con tiempos de respuesta acordados.</p>
+          <ul><li>Corrección de errores y mejoras</li><li>Copias de seguridad y monitoreo</li><li>Planes mensuales de soporte</li></ul>
+        </article>
+        <article class="svc">
+          <span class="code">06 · cloud</span>
+          <h3>Nube e infraestructura TI</h3>
+          <p>Te ayudamos a escoger la tecnología correcta y a organizar servidores, nube, redes y equipos.</p>
+          <ul><li>Diagnóstico tecnológico</li><li>Servidores, hosting y dominios</li><li>Redes y equipos de oficina</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="proceso">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">// proceso</p>
+        <h2>De la idea a producción</h2>
+        <p>Sabes en qué va tu proyecto en cada etapa y ves avances funcionando desde las primeras semanas.</p>
+      </div>
+      <ol class="pipeline">
+        <li><span class="stage">diagnóstico</span><h3>Entendemos el problema</h3><p>Analizamos tu proceso, lo que falla hoy y lo que necesitas lograr.</p></li>
+        <li><span class="stage">propuesta</span><h3>Alcance y costo</h3><p>Tiempos, entregables y precio por escrito, sin letra pequeña.</p></li>
+        <li><span class="stage">diseño</span><h3>Prototipo aprobado</h3><p>Pantallas y flujo aprobados por ti antes de programar.</p></li>
+        <li><span class="stage">desarrollo</span><h3>Entregas por etapas</h3><p>Versiones que puedes probar con tu equipo cada dos semanas.</p></li>
+        <li><span class="stage">deploy</span><h3>Puesta en marcha</h3><p>Publicación, capacitación y soporte después de la entrega.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="proyectos">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">// proyectos</p>
+        <h2>Trabajo que hemos entregado</h2>
+        <p>Algunos de los proyectos desarrollados por nuestro equipo.</p>
+      </div>
+      <div class="projects">
+        <article class="proj">
+          <div class="proj-top"><span class="tag">ejemplo · reemplazar</span><span class="proj-id">#001</span></div>
+          <h3>[Nombre del proyecto 1]</h3>
+          <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+          <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+        </article>
+        <article class="proj">
+          <div class="proj-top"><span class="tag">ejemplo · reemplazar</span><span class="proj-id">#002</span></div>
+          <h3>[Nombre del proyecto 2]</h3>
+          <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+          <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+        </article>
+        <article class="proj">
+          <div class="proj-top"><span class="tag">ejemplo · reemplazar</span><span class="proj-id">#003</span></div>
+          <h3>[Nombre del proyecto 3]</h3>
+          <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+          <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="equipo">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">// equipo</p>
+        <h2>Quiénes somos</h2>
+        <p>DMC SOFTWARE S.A.S. es una empresa bogotana de desarrollo de software, fundada por tres socios que trabajan directamente en cada proyecto.</p>
+      </div>
+      <div class="team">
+        <div class="member"><div class="avatar" aria-hidden="true">CS</div><div><b>Carlos Andrés Santos Hernández</b><span>Ingeniero de Sistemas · Socio</span></div></div>
+        <div class="member"><div class="avatar" aria-hidden="true">MC</div><div><b>Miguel Andrés Calvo</b><span>Gerente · Socio</span></div></div>
+        <div class="member"><div class="avatar" aria-hidden="true">DC</div><div><b>Diego Andrés Calvo</b><span>Socio</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contacto">
+    <div class="wrap contact">
+      <div>
+        <div class="head head-tight">
+          <p class="eyebrow">// contacto</p>
+          <h2>Hablemos de tu proyecto</h2>
+          <p>Escríbenos y te respondemos con una primera propuesta. La reunión inicial no tiene costo.</p>
+        </div>
+        <div class="channels">
+          <div class="channel"><small>WhatsApp y teléfono</small><div class="row"><strong>321 371 5675</strong><button class="copy" type="button" data-copy="3213715675">Copiar</button></div></div>
+          <div class="channel"><small>Correo</small><div class="row"><strong>DMC@gmail.com</strong><button class="copy" type="button" data-copy="DMC@gmail.com">Copiar</button></div></div>
+          <div class="channel"><small>Oficina</small><strong>Calle 6C No. 82A - 91, Arlia de Castilla, Kennedy · Bogotá D.C.</strong></div>
+        </div>
+      </div>
+      <form id="cotizar" novalidate>
+        <p class="form-title">nuevo_proyecto.json</p>
+        <div class="two">
+          <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" autocomplete="name" required placeholder="Tu nombre"></div>
+          <div class="field"><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" autocomplete="organization" placeholder="Opcional"></div>
+        </div>
+        <div class="field"><label for="f-servicio">¿Qué necesitas?</label>
+          <select id="f-servicio" name="servicio">
+            <option>Página o aplicación web</option>
+            <option>Aplicación móvil</option>
+            <option>Software a la medida</option>
+            <option>Integración o automatización</option>
+            <option>Soporte y mantenimiento</option>
+            <option>Nube e infraestructura TI</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg">Cuéntanos tu proyecto</label><textarea id="f-msg" name="mensaje" required placeholder="¿Qué quieres resolver? ¿Para cuándo lo necesitas?"></textarea></div>
+        <button class="btn btn-primary" type="submit">Enviar por WhatsApp <span aria-hidden="true">→</span></button>
+        <p class="form-note">Al enviar se abre WhatsApp con tu mensaje listo para DMC SOFTWARE. Si no se abre, escríbenos al 321 371 5675.</p>
+        <p class="form-msg" id="form-msg" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 DMC SOFTWARE S.A.S. · Bogotá D.C., Colombia</span>
+    <span class="legal">CIIU 6201 · NIT en trámite · build 1.0.0</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
