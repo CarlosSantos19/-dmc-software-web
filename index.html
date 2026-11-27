@@ -6,6 +6,7 @@
   <title>DMC Software | Desarrollo de software en Bogotá</title>
   <meta name="description" content="DMC SOFTWARE S.A.S. — desarrollo de software a la medida, aplicaciones web y móviles, integraciones y soporte para empresas en Bogotá.">
   <meta name="theme-color" content="#1E4FD8">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
@@ -13,10 +14,42 @@
 </head>
 <body>
 
+<!-- Íconos (trazo de 24 px, color heredado) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-phone-app" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-call" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></symbol>
+  </defs>
+</svg>
+
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="DMC Software, inicio">
-      <span class="brand-mark" aria-hidden="true">D</span>
+      <img class="brand-logo" src="assets/logo.svg" alt="" width="36" height="36">
       <span class="brand-text"><b>DMC</b> Software</span>
     </a>
     <nav class="nav" aria-label="Principal">
@@ -30,56 +63,76 @@
 </header>
 
 <main id="inicio">
+  <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="wrap hero-grid">
-      <div>
-        <p class="pill">Desarrollo de software para empresas · Bogotá</p>
+      <div class="hero-copy">
+        <p class="pill"><svg class="i"><use href="#i-code"/></svg>Desarrollo de software para empresas · Bogotá</p>
         <h1>Tecnología a la medida para que tu empresa <span class="hl">crezca sin complicaciones</span>.</h1>
         <p class="lead">Creamos páginas web, aplicaciones y sistemas de gestión pensados para tu negocio. Te acompañamos desde la idea hasta el soporte, con un lenguaje claro y precios transparentes.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#contacto">Agenda una reunión gratis</a>
+          <a class="btn btn-primary" href="#contacto">Agenda una reunión gratis <svg class="i"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-ghost" href="#servicios">Conoce los servicios</a>
         </div>
         <ul class="checks">
-          <li>Primera asesoría sin costo</li>
-          <li>Avances que puedes ver cada dos semanas</li>
-          <li>Soporte cercano en Bogotá</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Primera asesoría sin costo</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Avances que puedes ver cada dos semanas</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Soporte cercano en Bogotá</li>
         </ul>
       </div>
 
-      <div class="mock" role="img" aria-label="Ejemplo de un panel de gestión con ventas, inventario y pedidos de una empresa">
-        <div class="mock-bar"><i></i><i></i><i></i><span>Panel de gestión · Tu empresa</span></div>
-        <div class="mock-body">
-          <div class="kpis">
-            <div class="kpi"><small>Ventas del mes</small><b>$48,2 M</b><span class="up">▲ 12%</span></div>
-            <div class="kpi"><small>Pedidos</small><b>326</b><span class="up">▲ 8%</span></div>
-            <div class="kpi"><small>Productos</small><b>1.248</b><span class="flat">en stock</span></div>
-          </div>
-          <div class="chart">
-            <small>Ventas por semana</small>
-            <div class="bars" aria-hidden="true">
-              <span style="--h:45%"></span><span style="--h:60%"></span><span style="--h:52%"></span><span style="--h:70%"></span><span style="--h:66%"></span><span style="--h:82%"></span><span style="--h:94%"></span>
+      <div class="visual" role="img" aria-label="Ejemplo de un panel de gestión en computador y una aplicación en celular, con avisos de factura enviada y copia de seguridad">
+        <div class="blob blob-a"></div>
+        <div class="blob blob-b"></div>
+
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span>Panel de gestión · Tu empresa</span></div>
+          <div class="mock-body">
+            <div class="kpis">
+              <div class="kpi"><small>Ventas del mes</small><b>$48,2 M</b><span class="up">▲ 12%</span></div>
+              <div class="kpi"><small>Pedidos</small><b>326</b><span class="up">▲ 8%</span></div>
+              <div class="kpi"><small>Productos</small><b>1.248</b><span class="flat">en stock</span></div>
+            </div>
+            <div class="chart">
+              <small>Ventas por semana</small>
+              <div class="bars" aria-hidden="true">
+                <span style="--h:45%"></span><span style="--h:60%"></span><span style="--h:52%"></span><span style="--h:70%"></span><span style="--h:66%"></span><span style="--h:82%"></span><span style="--h:94%"></span>
+              </div>
             </div>
           </div>
-          <div class="rows">
-            <div><span class="badge ok">Entregado</span>Pedido #1042 · Ferretería El Roble</div>
-            <div><span class="badge warn">En ruta</span>Pedido #1043 · Distribuidora Andina</div>
-          </div>
         </div>
-        <p class="mock-note">Ejemplo ilustrativo</p>
+
+        <div class="phone" aria-hidden="true">
+          <div class="phone-notch"></div>
+          <div class="phone-head"><small>Hola, Andrea</small><b>Mis pedidos</b></div>
+          <div class="phone-card"><span class="badge ok">Entregado</span><b>#1042</b><small>Ferretería El Roble</small></div>
+          <div class="phone-card"><span class="badge warn">En ruta</span><b>#1043</b><small>Distribuidora Andina</small></div>
+          <div class="phone-btn">Nuevo pedido</div>
+        </div>
+
+        <div class="toast toast-a" aria-hidden="true"><span class="t-ico ok"><svg class="i"><use href="#i-file"/></svg></span><div><b>Factura electrónica enviada</b><small>FE-2048 · hace 1 min</small></div></div>
+        <div class="toast toast-b" aria-hidden="true"><span class="t-ico blue"><svg class="i"><use href="#i-shield"/></svg></span><div><b>Copia de seguridad lista</b><small>Hoy, 2:00 a. m.</small></div></div>
+        <p class="visual-note">Ejemplo ilustrativo</p>
       </div>
     </div>
   </section>
 
-  <section class="strip" aria-label="Tecnologías con las que trabajamos">
-    <div class="wrap strip-inner">
-      <span class="strip-label">Trabajamos con tecnologías confiables</span>
-      <ul class="logos">
-        <li>React</li><li>Node.js</li><li>PHP · Laravel</li><li>Python</li><li>Flutter</li><li>MySQL</li><li>PostgreSQL</li><li>AWS</li>
+  <!-- ============ SECTORES ============ -->
+  <section class="sectors" aria-label="Sectores que atendemos">
+    <div class="wrap sectors-inner">
+      <span class="sectors-label">Soluciones para empresas de</span>
+      <ul>
+        <li><svg class="i"><use href="#i-store"/></svg>Comercio</li>
+        <li><svg class="i"><use href="#i-pulse"/></svg>Salud</li>
+        <li><svg class="i"><use href="#i-truck"/></svg>Logística</li>
+        <li><svg class="i"><use href="#i-school"/></svg>Educación</li>
+        <li><svg class="i"><use href="#i-food"/></svg>Restaurantes</li>
+        <li><svg class="i"><use href="#i-briefcase"/></svg>Servicios</li>
       </ul>
     </div>
   </section>
 
+  <!-- ============ SERVICIOS ============ -->
   <section class="block" id="servicios">
     <div class="wrap">
       <div class="head">
@@ -89,39 +142,63 @@
       </div>
       <div class="services">
         <article class="svc">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></svg></div>
+          <div class="ico"><svg class="i"><use href="#i-monitor"/></svg></div>
           <h3>Páginas y aplicaciones web</h3>
           <p>Sitios corporativos, tiendas en línea y portales para clientes, rápidos y fáciles de administrar.</p>
+          <a class="more" href="#contacto">Cotizar <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="svc">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+          <div class="ico green"><svg class="i"><use href="#i-phone-app"/></svg></div>
           <h3>Aplicaciones móviles</h3>
           <p>Apps para Android y iOS para tus clientes, vendedores o técnicos, conectadas a tus sistemas.</p>
+          <a class="more" href="#contacto">Cotizar <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="svc">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+          <div class="ico"><svg class="i"><use href="#i-chart"/></svg></div>
           <h3>Software a la medida</h3>
           <p>Inventarios, ventas, citas, cartera y reportes, hechos a la forma en que trabaja tu empresa.</p>
+          <a class="more" href="#contacto">Cotizar <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="svc">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7h8a4 4 0 0 1 0 8h-1M16 17H8a4 4 0 0 1 0-8h1"/></svg></div>
+          <div class="ico green"><svg class="i"><use href="#i-link"/></svg></div>
           <h3>Integraciones y automatización</h3>
           <p>Facturación electrónica, pagos en línea, WhatsApp y correo trabajando juntos, sin digitar dos veces.</p>
+          <a class="more" href="#contacto">Cotizar <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="svc">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div class="ico"><svg class="i"><use href="#i-shield"/></svg></div>
           <h3>Soporte y mantenimiento</h3>
           <p>Mantenemos tu software actualizado, seguro y con copias de seguridad. Planes mensuales.</p>
+          <a class="more" href="#contacto">Cotizar <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="svc">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 9a4.5 4.5 0 0 1-1 9z"/></svg></div>
+          <div class="ico green"><svg class="i"><use href="#i-cloud"/></svg></div>
           <h3>Nube e infraestructura TI</h3>
           <p>Hosting, dominios, servidores, redes y equipos de oficina, organizados y funcionando.</p>
+          <a class="more" href="#contacto">Cotizar <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
       </div>
     </div>
   </section>
 
+  <!-- ============ POR QUÉ ============ -->
+  <section class="why">
+    <div class="wrap why-grid">
+      <div class="why-head">
+        <p class="eyebrow eyebrow-light">Por qué elegirnos</p>
+        <h2>Software serio, trato cercano</h2>
+        <p>Trabajamos como el área de tecnología de tu empresa: respondemos rápido, explicamos sin tecnicismos y cuidamos tu información.</p>
+      </div>
+      <ul class="why-list">
+        <li><span class="w-ico"><svg class="i"><use href="#i-code"/></svg></span><div><b>El código es tuyo</b><p>Al terminar te entregamos el código fuente y la documentación.</p></div></li>
+        <li><span class="w-ico"><svg class="i"><use href="#i-lock"/></svg></span><div><b>Seguridad desde el inicio</b><p>Accesos por usuario, copias de seguridad y protección de datos personales.</p></div></li>
+        <li><span class="w-ico"><svg class="i"><use href="#i-headset"/></svg></span><div><b>Soporte que responde</b><p>Hablas directamente con quien construyó tu sistema.</p></div></li>
+        <li><span class="w-ico"><svg class="i"><use href="#i-file"/></svg></span><div><b>Precio claro</b><p>Propuesta por escrito con alcance, tiempos y valor desde el principio.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PROCESO ============ -->
   <section class="block alt" id="proceso">
     <div class="wrap">
       <div class="head">
@@ -130,15 +207,16 @@
         <p>Sabes en qué va tu proyecto en cada momento y cuánto va a costar desde el principio.</p>
       </div>
       <ol class="steps">
-        <li><span class="num">1</span><h3>Conversamos</h3><p>Nos cuentas qué necesitas y entendemos cómo funciona tu negocio.</p></li>
-        <li><span class="num">2</span><h3>Te proponemos</h3><p>Recibes por escrito el alcance, los tiempos y el precio.</p></li>
-        <li><span class="num">3</span><h3>Diseñamos contigo</h3><p>Apruebas cómo se verá antes de empezar a programar.</p></li>
-        <li><span class="num">4</span><h3>Construimos</h3><p>Ves y pruebas avances reales cada dos semanas.</p></li>
-        <li><span class="num">5</span><h3>Te acompañamos</h3><p>Publicamos, capacitamos a tu equipo y damos soporte.</p></li>
+        <li><div class="step-top"><span class="s-ico"><svg class="i"><use href="#i-message"/></svg></span><span class="num">01</span></div><h3>Conversamos</h3><p>Nos cuentas qué necesitas y entendemos cómo funciona tu negocio.</p></li>
+        <li><div class="step-top"><span class="s-ico"><svg class="i"><use href="#i-file"/></svg></span><span class="num">02</span></div><h3>Te proponemos</h3><p>Recibes por escrito el alcance, los tiempos y el precio.</p></li>
+        <li><div class="step-top"><span class="s-ico"><svg class="i"><use href="#i-pen"/></svg></span><span class="num">03</span></div><h3>Diseñamos contigo</h3><p>Apruebas cómo se verá antes de empezar a programar.</p></li>
+        <li><div class="step-top"><span class="s-ico"><svg class="i"><use href="#i-code"/></svg></span><span class="num">04</span></div><h3>Construimos</h3><p>Ves y pruebas avances reales cada dos semanas.</p></li>
+        <li><div class="step-top"><span class="s-ico"><svg class="i"><use href="#i-rocket"/></svg></span><span class="num">05</span></div><h3>Te acompañamos</h3><p>Publicamos, capacitamos a tu equipo y damos soporte.</p></li>
       </ol>
     </div>
   </section>
 
+  <!-- ============ PROYECTOS ============ -->
   <section class="block" id="proyectos">
     <div class="wrap">
       <div class="head">
@@ -148,42 +226,64 @@
       </div>
       <div class="projects">
         <article class="proj">
-          <span class="tag">Ejemplo · reemplazar</span>
-          <h3>[Nombre del proyecto 1]</h3>
-          <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
-          <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+          <div class="proj-img"><img src="assets/img/proyecto-sistema.svg" alt="Ilustración de un sistema de gestión" loading="lazy" width="480" height="270"></div>
+          <div class="proj-body">
+            <span class="tag">Ejemplo · reemplazar</span>
+            <h3>[Nombre del proyecto 1]</h3>
+            <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+            <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+          </div>
         </article>
         <article class="proj">
-          <span class="tag">Ejemplo · reemplazar</span>
-          <h3>[Nombre del proyecto 2]</h3>
-          <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
-          <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+          <div class="proj-img"><img src="assets/img/proyecto-web.svg" alt="Ilustración de una página web corporativa" loading="lazy" width="480" height="270"></div>
+          <div class="proj-body">
+            <span class="tag">Ejemplo · reemplazar</span>
+            <h3>[Nombre del proyecto 2]</h3>
+            <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+            <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+          </div>
         </article>
         <article class="proj">
-          <span class="tag">Ejemplo · reemplazar</span>
-          <h3>[Nombre del proyecto 3]</h3>
-          <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
-          <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+          <div class="proj-img"><img src="assets/img/proyecto-app.svg" alt="Ilustración de una aplicación móvil" loading="lazy" width="480" height="270"></div>
+          <div class="proj-body">
+            <span class="tag">Ejemplo · reemplazar</span>
+            <h3>[Nombre del proyecto 3]</h3>
+            <p>[Cliente o sector] · [Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+            <div class="stack"><span>[Tecnología]</span><span>[Tecnología]</span></div>
+          </div>
         </article>
+      </div>
+      <div class="tech">
+        <span>Tecnologías que usamos</span>
+        <ul>
+          <li><svg class="i"><use href="#i-code"/></svg>React</li><li><svg class="i"><use href="#i-code"/></svg>Node.js</li><li><svg class="i"><use href="#i-code"/></svg>PHP · Laravel</li><li><svg class="i"><use href="#i-code"/></svg>Python</li><li><svg class="i"><use href="#i-phone-app"/></svg>Flutter</li><li><svg class="i"><use href="#i-database"/></svg>MySQL</li><li><svg class="i"><use href="#i-database"/></svg>PostgreSQL</li><li><svg class="i"><use href="#i-cloud"/></svg>AWS</li>
+        </ul>
       </div>
     </div>
   </section>
 
+  <!-- ============ NOSOTROS ============ -->
   <section class="block alt" id="equipo">
     <div class="wrap about">
-      <div class="head head-tight">
-        <p class="eyebrow">Nosotros</p>
-        <h2>Un equipo cercano que entiende tu negocio</h2>
-        <p>DMC SOFTWARE S.A.S. es una empresa bogotana de desarrollo de software. Sus tres socios trabajan directamente en cada proyecto, así que siempre hablas con quien construye tu solución.</p>
+      <div class="about-img">
+        <img src="assets/img/equipo.svg" alt="Ilustración de un espacio de trabajo de desarrollo de software" loading="lazy" width="560" height="420">
       </div>
-      <div class="team">
-        <div class="member"><div class="avatar" aria-hidden="true">CS</div><div><b>Carlos Andrés Santos Hernández</b><span>Ingeniero de Sistemas · Socio</span></div></div>
-        <div class="member"><div class="avatar" aria-hidden="true">MC</div><div><b>Miguel Andrés Calvo</b><span>Gerente · Socio</span></div></div>
-        <div class="member"><div class="avatar" aria-hidden="true">DC</div><div><b>Diego Andrés Calvo</b><span>Socio</span></div></div>
+      <div class="about-copy">
+        <div class="head head-tight">
+          <p class="eyebrow">Nosotros</p>
+          <h2>Un equipo cercano que entiende tu negocio</h2>
+          <p>DMC SOFTWARE S.A.S. es una empresa bogotana de desarrollo de software. Sus tres socios trabajan directamente en cada proyecto, así que siempre hablas con quien construye tu solución.</p>
+        </div>
+        <div class="team">
+          <div class="member"><div class="avatar" aria-hidden="true">CS</div><div><b>Carlos Andrés Santos Hernández</b><span>Ingeniero de Sistemas · Socio</span></div></div>
+          <div class="member"><div class="avatar" aria-hidden="true">MC</div><div><b>Miguel Andrés Calvo</b><span>Gerente · Socio</span></div></div>
+          <div class="member"><div class="avatar" aria-hidden="true">DC</div><div><b>Diego Andrés Calvo</b><span>Socio</span></div></div>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- ============ CONTACTO ============ -->
   <section class="block" id="contacto">
     <div class="wrap">
       <div class="contact">
@@ -192,9 +292,9 @@
           <h2>¿Hablamos de tu proyecto?</h2>
           <p>Cuéntanos qué necesitas y te respondemos con una propuesta. La primera reunión no tiene costo.</p>
           <div class="channels">
-            <div class="channel"><small>WhatsApp y teléfono</small><div class="row"><strong>321 371 5675</strong><button class="copy" type="button" data-copy="3213715675">Copiar</button></div></div>
-            <div class="channel"><small>Correo</small><div class="row"><strong>DMC@gmail.com</strong><button class="copy" type="button" data-copy="DMC@gmail.com">Copiar</button></div></div>
-            <div class="channel"><small>Oficina</small><strong>Calle 6C No. 82A - 91, Arlia de Castilla, Kennedy · Bogotá D.C.</strong></div>
+            <div class="channel"><span class="c-ico"><svg class="i"><use href="#i-call"/></svg></span><div><small>WhatsApp y teléfono</small><div class="row"><strong>321 371 5675</strong><button class="copy" type="button" data-copy="3213715675">Copiar</button></div></div></div>
+            <div class="channel"><span class="c-ico"><svg class="i"><use href="#i-mail"/></svg></span><div><small>Correo</small><div class="row"><strong>DMC@gmail.com</strong><button class="copy" type="button" data-copy="DMC@gmail.com">Copiar</button></div></div></div>
+            <div class="channel"><span class="c-ico"><svg class="i"><use href="#i-pin"/></svg></span><div><small>Oficina</small><strong>Calle 6C No. 82A - 91, Arlia de Castilla, Kennedy · Bogotá D.C.</strong></div></div>
           </div>
         </div>
         <form id="cotizar" novalidate>
@@ -213,7 +313,7 @@
             </select>
           </div>
           <div class="field"><label for="f-msg">Cuéntanos tu proyecto</label><textarea id="f-msg" name="mensaje" required placeholder="¿Qué te gustaría resolver? ¿Para cuándo lo necesitas?"></textarea></div>
-          <button class="btn btn-primary btn-block" type="submit">Enviar por WhatsApp</button>
+          <button class="btn btn-primary btn-block" type="submit"><svg class="i"><use href="#i-chat"/></svg>Enviar por WhatsApp</button>
           <p class="form-note">Se abrirá WhatsApp con tu mensaje listo. Si no se abre, escríbenos al 321 371 5675.</p>
           <p class="form-msg" id="form-msg" role="status" hidden></p>
         </form>
@@ -223,11 +323,19 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>© 2026 DMC SOFTWARE S.A.S. · Bogotá D.C., Colombia</span>
-    <span>NIT en trámite</span>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/logo.svg" alt="" width="32" height="32">
+      <div><b>DMC SOFTWARE S.A.S.</b><span>Desarrollo de software · Bogotá D.C., Colombia</span></div>
+    </div>
+    <nav class="foot-nav" aria-label="Pie de página">
+      <a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a>
+    </nav>
+    <span class="foot-legal">© 2026 DMC SOFTWARE S.A.S. · NIT en trámite</span>
   </div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/573213715675" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="i"><use href="#i-chat"/></svg><span>WhatsApp</span></a>
 
 <script src="js/main.js"></script>
 </body>

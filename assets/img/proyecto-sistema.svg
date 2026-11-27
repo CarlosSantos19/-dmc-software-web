@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-label="Ilustración de un sistema de gestión con gráficas">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E7EEFD"/><stop offset="1" stop-color="#F3F7FD"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B83F0"/><stop offset="1" stop-color="#1E4FD8"/></linearGradient>
+  </defs>
+  <rect width="480" height="270" fill="url(#bg)"/>
+  <circle cx="430" cy="40" r="70" fill="#1E4FD8" opacity=".06"/>
+  <rect x="50" y="34" width="380" height="216" rx="14" fill="#fff" stroke="#D9E2F0"/>
+  <rect x="50" y="34" width="380" height="28" rx="14" fill="#F3F7FD"/>
+  <rect x="50" y="50" width="380" height="12" fill="#F3F7FD"/>
+  <circle cx="68" cy="48" r="4" fill="#D3DCEA"/><circle cx="82" cy="48" r="4" fill="#D3DCEA"/><circle cx="96" cy="48" r="4" fill="#D3DCEA"/>
+  <rect x="50" y="62" width="70" height="188" fill="#14213D"/>
+  <rect x="62" y="78" width="46" height="8" rx="4" fill="#5EE3B5"/>
+  <rect x="62" y="98" width="38" height="6" rx="3" fill="#55627A"/>
+  <rect x="62" y="114" width="42" height="6" rx="3" fill="#55627A"/>
+  <rect x="62" y="130" width="34" height="6" rx="3" fill="#55627A"/>
+  <rect x="62" y="146" width="40" height="6" rx="3" fill="#55627A"/>
+  <rect x="134" y="76" width="88" height="46" rx="8" fill="#fff" stroke="#E1E8F2"/>
+  <rect x="144" y="86" width="40" height="5" rx="2.5" fill="#A9B5C8"/><rect x="144" y="98" width="56" height="12" rx="4" fill="#14213D"/>
+  <rect x="230" y="76" width="88" height="46" rx="8" fill="#fff" stroke="#E1E8F2"/>
+  <rect x="240" y="86" width="40" height="5" rx="2.5" fill="#A9B5C8"/><rect x="240" y="98" width="46" height="12" rx="4" fill="#14213D"/>
+  <rect x="326" y="76" width="92" height="46" rx="8" fill="#E3F6EF"/>
+  <rect x="336" y="86" width="40" height="5" rx="2.5" fill="#12A27A" opacity=".6"/><rect x="336" y="98" width="52" height="12" rx="4" fill="#12A27A"/>
+  <rect x="134" y="132" width="184" height="104" rx="8" fill="#fff" stroke="#E1E8F2"/>
+  <rect x="150" y="196" width="16" height="28" rx="3" fill="url(#bar)"/><rect x="174" y="180" width="16" height="44" rx="3" fill="url(#bar)"/>
+  <rect x="198" y="188" width="16" height="36" rx="3" fill="url(#bar)"/><rect x="222" y="166" width="16" height="58" rx="3" fill="url(#bar)"/>
+  <rect x="246" y="172" width="16" height="52" rx="3" fill="url(#bar)"/><rect x="270" y="150" width="16" height="74" rx="3" fill="#12A27A"/>
+  <rect x="150" y="144" width="60" height="6" rx="3" fill="#A9B5C8"/>
+  <rect x="326" y="132" width="92" height="104" rx="8" fill="#fff" stroke="#E1E8F2"/>
+  <circle cx="372" cy="180" r="30" fill="none" stroke="#E7EEFD" stroke-width="12"/>
+  <circle cx="372" cy="180" r="30" fill="none" stroke="#1E4FD8" stroke-width="12" stroke-dasharray="130 189" transform="rotate(-90 372 180)"/>
+  <circle cx="372" cy="180" r="30" fill="none" stroke="#12A27A" stroke-width="12" stroke-dasharray="36 189" stroke-dashoffset="-130" transform="rotate(-90 372 180)"/>
+</svg>
