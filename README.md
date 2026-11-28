@@ -10,8 +10,14 @@ sitio-web/
 ├── css/
 │   └── styles.css  # Estilos (modo claro y oscuro, diseño adaptable a celular)
 └── js/
-    └── main.js     # Botones de copiar y formulario de contacto por WhatsApp
+    ├── main.js     # Banner, botones de copiar y formulario de contacto por WhatsApp
+    └── chat.js     # Asistente virtual (modo guiado o con IA)
+chatbot-worker/     # Servidor del chatbot con IA (Cloudflare Worker + Claude)
 ```
+
+## Asistente virtual
+
+El chat funciona en **modo guiado** (preguntas frecuentes) mientras `CHAT_ENDPOINT` en `js/chat.js` esté vacío. Para activar las respuestas con IA, publique el servidor siguiendo `chatbot-worker/README.md` y pegue su dirección en `CHAT_ENDPOINT`.
 
 Es un sitio estático: HTML, CSS y JavaScript puro, sin dependencias ni compilación.
 
