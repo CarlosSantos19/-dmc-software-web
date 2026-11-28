@@ -11,12 +11,69 @@
   var AI = CHAT_ENDPOINT !== '';
 
   var FAQ = [
-    { q: '¿Qué servicios ofrecen?', a: 'Desarrollamos software a la medida (inventarios, ventas, CRM), aplicaciones web y móviles, integraciones con facturación electrónica, pagos y WhatsApp, asistentes con IA, soporte y nube. ¿Cuál te interesa?' },
+    { q: '¿Qué servicios ofrecen?', a: 'Desarrollamos software a la medida (inventarios, ventas, CRM), aplicaciones web y móviles, integraciones con facturación electrónica, pagos y WhatsApp, asistentes con IA, soporte y nube. Escribe cuál te interesa y te cuento más.' },
     { q: '¿Cuánto cuesta un proyecto?', a: 'Depende del alcance. Después de una reunión corta y gratuita te enviamos una propuesta por escrito con precio, tiempos y entregables, sin compromiso.' },
     { q: '¿Cuánto se demoran?', a: 'Trabajamos por etapas y entregamos versiones funcionales cada dos semanas. El tiempo total queda definido en la propuesta según lo que necesites.' },
     { q: '¿Cómo trabajan?', a: '1) Diagnóstico, 2) Propuesta por escrito, 3) Diseño aprobado por ti, 4) Desarrollo con entregas cada dos semanas, 5) Puesta en marcha, capacitación y soporte. Al final el código es tuyo.' },
     { q: 'Quiero hablar con alguien', a: 'Con gusto. Escríbenos por WhatsApp al 321 371 5675 y te atiende directamente nuestro equipo.', wa: true }
   ];
+
+  // Modo guiado: temas que el asistente reconoce en lo que escribe el visitante
+  // (palabras sin tildes y en minúscula). El primero que coincide responde.
+  var TOPICS = [
+    { k: ['hola', 'buenas', 'buenos dias', 'buenas tardes', 'buenas noches', 'saludos'], only: true,
+      a: '¡Hola! Cuéntame qué necesitas para tu empresa: un sistema, una app, una página web… o pregúntame por precios y tiempos.' },
+    { k: ['gracias', 'muy amable', 'perfecto', 'listo', 'genial'], only: true,
+      a: '¡Con gusto! Si quieres avanzar, escríbenos por WhatsApp y te preparamos una propuesta sin costo.', wa: true },
+    { k: ['precio', 'costo', 'cuesta', 'cuanto vale', 'valor', 'cotiza', 'presupuesto', 'tarifa', 'cobran'],
+      a: 'El precio depende del alcance. Hacemos una reunión corta y gratuita y luego te enviamos una propuesta por escrito con precio, tiempos y entregables, sin compromiso.', wa: true },
+    { k: ['demora', 'tiempo', 'cuanto tarda', 'cuando', 'plazo', 'rapido', 'semanas', 'meses'],
+      a: 'Trabajamos por etapas y te mostramos versiones funcionales cada dos semanas. El tiempo total depende de lo que necesites y queda definido en la propuesta.' },
+    { k: ['inventario', 'bodega', 'stock', 'existencias', 'kardex'],
+      a: 'Sí, hacemos sistemas de inventario a la medida: entradas y salidas, alertas de stock mínimo, varias bodegas, reportes en Excel y conexión con ventas y facturación electrónica.', wa: true },
+    { k: ['factura', 'facturacion', 'dian', 'nomina electronica'],
+      a: 'Integramos tu sistema con la facturación electrónica de la DIAN para que las facturas salgan automáticamente desde tus ventas o pedidos.', wa: true },
+    { k: ['app', 'aplicacion', 'movil', 'celular', 'android', 'iphone', 'ios', 'play store'],
+      a: 'Desarrollamos aplicaciones móviles para Android e iOS: pedidos, domicilios, reservas, apps para vendedores o técnicos, conectadas a tu sistema y publicadas en las tiendas.', wa: true },
+    { k: ['pagina', 'web', 'sitio', 'tienda', 'ecommerce', 'e-commerce', 'landing', 'vender en linea', 'online'],
+      a: 'Hacemos páginas corporativas, tiendas en línea con pagos (PSE, tarjetas) y portales para clientes, rápidos, seguros y fáciles de administrar.', wa: true },
+    { k: [' ia', 'inteligencia artificial', 'chatbot', 'bot', 'asistente', 'automatiz', 'gpt', 'gemini'],
+      a: 'Creamos asistentes con inteligencia artificial que atienden a tus clientes 24/7, automatizan tareas repetitivas y te ayudan a analizar tus datos. ¡Como este asistente!', wa: true },
+    { k: ['crm', 'clientes', 'ventas', 'cartera', 'citas', 'agenda', 'reservas', 'erp', 'sistema', 'software', 'medida', 'excel'],
+      a: 'Hacemos software a la medida para tu forma de trabajar: ventas, clientes (CRM), cartera, citas o reservas y reportes. Si hoy lo llevas en Excel, lo pasamos a un sistema propio.', wa: true },
+    { k: ['pago', 'pse', 'pasarela', 'whatsapp', 'integra', 'api', 'conectar'],
+      a: 'Conectamos tus herramientas: pasarelas de pago como PSE, WhatsApp, correo, facturación electrónica y otros sistemas mediante APIs, para no digitar dos veces.', wa: true },
+    { k: ['soporte', 'mantenimiento', 'falla', 'error', 'actualiza', 'backup', 'copia de seguridad', 'hosting', 'servidor', 'dominio', 'nube', ' red ', ' redes '],
+      a: 'Damos soporte y mantenimiento con planes mensuales: corrección de errores, actualizaciones, copias de seguridad, monitoreo, hosting, dominios y servidores.', wa: true },
+    { k: ['donde', 'ubica', 'direccion', 'oficina', 'bogota', 'visitar'],
+      a: 'Estamos en Bogotá: Calle 6C No. 82A - 91, Kennedy. También trabajamos de forma remota con empresas de todo el país.' },
+    { k: ['contacto', 'telefono', 'llamar', 'numero', 'correo', 'email', 'hablar', 'asesor', 'persona', 'humano'],
+      a: 'Escríbenos por WhatsApp o llámanos al 321 371 5675, o al correo DMC@gmail.com. Te atiende directamente nuestro equipo.', wa: true },
+    { k: ['proceso', 'como trabajan', 'metodologia', 'pasos', 'etapas'],
+      a: '1) Diagnóstico, 2) Propuesta por escrito, 3) Diseño aprobado por ti, 4) Desarrollo con entregas cada dos semanas, 5) Puesta en marcha, capacitación y soporte. Al final el código es tuyo.' },
+    { k: ['servicio', 'que hacen', 'ofrecen', 'que venden'],
+      a: 'Desarrollamos software a la medida (inventarios, ventas, CRM), aplicaciones web y móviles, integraciones con facturación electrónica, pagos y WhatsApp, asistentes con IA, soporte y nube. Escribe cuál te interesa.' }
+  ];
+
+  function normalize(s) {
+    return ' ' + s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[¿?¡!.,;:]/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
+  }
+
+  function guidedAnswer(text) {
+    var t = normalize(text);
+    var words = t.trim().split(' ').length;
+    for (var i = 0; i < TOPICS.length; i++) {
+      var topic = TOPICS[i];
+      if (topic.only && words > 4) continue; // saludos/gracias solo si el mensaje es corto
+      for (var j = 0; j < topic.k.length; j++) {
+        if (t.indexOf(topic.k[j]) !== -1) return { a: topic.a, wa: topic.wa ? true : false };
+      }
+    }
+    return {
+      a: 'Esa pregunta la responde mejor nuestro equipo. Te dejo el mensaje listo para enviarlo por WhatsApp.',
+      wa: WA + '?text=' + encodeURIComponent('Hola DMC SOFTWARE, ' + text)
+    };
+  }
 
   var history = [];
   var busy = false;
@@ -37,11 +94,9 @@
       '</header>' +
       '<div class="chat-log" role="log" aria-live="polite"></div>' +
       '<div class="chat-chips"></div>' +
-      (AI
-        ? '<form class="chat-form"><label class="sr-only" for="chat-input">Escribe tu mensaje</label>' +
-          '<input id="chat-input" autocomplete="off" maxlength="1500" placeholder="Escribe tu pregunta…">' +
-          '<button type="submit" aria-label="Enviar"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button></form>'
-        : '') +
+      '<form class="chat-form"><label class="sr-only" for="chat-input">Escribe tu mensaje</label>' +
+        '<input id="chat-input" autocomplete="off" maxlength="1500" placeholder="Escribe tu pregunta…">' +
+        '<button type="submit" aria-label="Enviar"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button></form>' +
       '<p class="chat-legal">' + (AI ? 'Respuestas generadas con IA; pueden contener errores. ' : '') +
         'No compartas datos sensibles. Tratamos tus datos según la Ley 1581 de 2012.</p>' +
     '</section>';
@@ -68,7 +123,7 @@
     }
     if (withWa) {
       var a = document.createElement('a');
-      a.href = WA; a.target = '_blank'; a.rel = 'noopener';
+      a.href = typeof withWa === 'string' ? withWa : WA; a.target = '_blank'; a.rel = 'noopener';
       a.className = 'msg-wa'; a.textContent = 'Abrir WhatsApp';
       el.appendChild(document.createElement('br'));
       el.appendChild(a);
@@ -104,8 +159,10 @@
     addMsg(text, 'user');
 
     if (!AI || (faq && faq.wa)) {
+      var ans = faq ? { a: faq.a, wa: !!faq.wa } : guidedAnswer(text);
       var t = typing();
-      setTimeout(function () { t.remove(); addMsg(faq.a, 'bot', !!faq.wa); }, 500);
+      busy = true;
+      setTimeout(function () { t.remove(); addMsg(ans.a, 'bot', ans.wa); busy = false; if (input) input.focus(); }, 600);
       return;
     }
     sendToAI(text, faq);
@@ -135,7 +192,10 @@
         t.remove();
         history.pop();
         if (faq) { addMsg(faq.a, 'bot', !!faq.wa); return; }
-        addMsg((err && err.userMsg) || 'No pude responder en este momento. Escríbenos por WhatsApp y te atendemos.', 'bot', true);
+        if (err && err.userMsg) { addMsg(err.userMsg, 'bot', true); return; }
+        // Si la IA no está disponible, responde el modo guiado
+        var g = guidedAnswer(text);
+        addMsg(g.a, 'bot', g.wa);
       })
       .then(function () { busy = false; if (input) input.focus(); });
   }
@@ -161,7 +221,7 @@
     if (isOpen && !greeted) {
       greeted = true;
       addMsg('¡Hola! Soy el asistente de DMC SOFTWARE. ' +
-        (AI ? 'Pregúntame lo que quieras sobre nuestros servicios o elige una opción.' : 'Elige una pregunta y te respondo.'), 'bot');
+        'Escríbeme tu pregunta o elige una opción.', 'bot');
       renderChips();
     }
     if (isOpen && input) setTimeout(function () { input.focus(); }, 50);
