@@ -51,4 +51,6 @@ Fotos del banner, usadas bajo la [Licencia de Unsplash](https://unsplash.com/lic
 - `assets/img/banner-codigo.jpg` — Alicia Christin Gerald, "Developer typing code on a laptop screen" (unsplash.com/photos/xaWYIbNIOdw)
 - `assets/img/banner-apps.jpg` — Vitaly Gariev, "Young woman smiling while using her smartphone at desk" (unsplash.com/photos/FCKsQCXyWDg)
 
+- `assets/img/proceso-celebracion.jpg` — Vitaly Gariev, "Diverse team celebrating success at office desk" (unsplash.com/photos/jPLvaZ06uy0)
+
 Logo, íconos e ilustraciones SVG: propios de DMC SOFTWARE S.A.S.
