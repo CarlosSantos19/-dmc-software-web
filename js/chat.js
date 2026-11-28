@@ -11,11 +11,11 @@
   var AI = CHAT_ENDPOINT !== '';
 
   var FAQ = [
-    { q: '¿Qué servicios ofrecen?', a: 'Desarrollamos software a la medida (inventarios, ventas, CRM), aplicaciones web y móviles, integraciones con facturación electrónica, pagos y WhatsApp, asistentes con IA, soporte y nube. Escribe cuál te interesa y te cuento más.' },
-    { q: '¿Cuánto cuesta un proyecto?', a: 'Depende del alcance. Después de una reunión corta y gratuita te enviamos una propuesta por escrito con precio, tiempos y entregables, sin compromiso.' },
-    { q: '¿Cuánto se demoran?', a: 'Trabajamos por etapas y entregamos versiones funcionales cada dos semanas. El tiempo total queda definido en la propuesta según lo que necesites.' },
-    { q: '¿Cómo trabajan?', a: '1) Diagnóstico, 2) Propuesta por escrito, 3) Diseño aprobado por ti, 4) Desarrollo con entregas cada dos semanas, 5) Puesta en marcha, capacitación y soporte. Al final el código es tuyo.' },
-    { q: 'Quiero hablar con alguien', a: 'Con gusto. Escríbenos por WhatsApp al 321 371 5675 y te atiende directamente nuestro equipo.', wa: true }
+    { q: '¿Qué servicios ofrecen?', l: 'Servicios', a: 'Desarrollamos software a la medida (inventarios, ventas, CRM), aplicaciones web y móviles, integraciones con facturación electrónica, pagos y WhatsApp, asistentes con IA, soporte y nube. Escribe cuál te interesa y te cuento más.' },
+    { q: '¿Cuánto cuesta un proyecto?', l: 'Precios', a: 'Depende del alcance. Después de una reunión corta y gratuita te enviamos una propuesta por escrito con precio, tiempos y entregables, sin compromiso.' },
+    { q: '¿Cuánto se demoran?', l: 'Tiempos', a: 'Trabajamos por etapas y entregamos versiones funcionales cada dos semanas. El tiempo total queda definido en la propuesta según lo que necesites.' },
+    { q: '¿Cómo trabajan?', l: 'Cómo trabajamos', a: '1) Diagnóstico, 2) Propuesta por escrito, 3) Diseño aprobado por ti, 4) Desarrollo con entregas cada dos semanas, 5) Puesta en marcha, capacitación y soporte. Al final el código es tuyo.' },
+    { q: 'Quiero hablar con alguien', l: 'Hablar con alguien', a: 'Con gusto. Escríbenos por WhatsApp al 321 371 5675 y te atiende directamente nuestro equipo.', wa: true }
   ];
 
   // Modo guiado: temas que el asistente reconoce en lo que escribe el visitante
@@ -147,7 +147,7 @@
     chips.innerHTML = '';
     FAQ.forEach(function (f) {
       var b = document.createElement('button');
-      b.type = 'button'; b.className = 'chip-q'; b.textContent = f.q;
+      b.type = 'button'; b.className = 'chip-q'; b.textContent = f.l || f.q;
       b.addEventListener('click', function () { ask(f.q, f); });
       chips.appendChild(b);
     });
