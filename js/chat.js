@@ -59,7 +59,13 @@
   function addMsg(text, who, withWa) {
     var el = document.createElement('div');
     el.className = 'msg ' + (who === 'user' ? 'msg-user' : 'msg-bot');
-    el.textContent = text;
+    if (who === 'user') {
+      el.textContent = text;
+    } else {
+      // Texto seguro: se escapa todo y solo se permite **negrita**
+      var safe = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      el.innerHTML = safe.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/^\s*[*-]\s+/gm, '• ');
+    }
     if (withWa) {
       var a = document.createElement('a');
       a.href = WA; a.target = '_blank'; a.rel = 'noopener';

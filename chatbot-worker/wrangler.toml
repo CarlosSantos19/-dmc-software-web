@@ -6,8 +6,13 @@ compatibility_flags = ["nodejs_compat"]
 [vars]
 # Sitios que pueden usar el chatbot (separados por coma)
 ALLOWED_ORIGINS = "https://carlossantos19.github.io,http://localhost:8000,http://127.0.0.1:8000"
-# Modelo de Claude. Para reducir costos se puede cambiar a "claude-haiku-5-5".
+# Proveedor de IA: "gemini" (Google) o "claude" (Anthropic)
+PROVIDER = "gemini"
+# Modelos de Gemini en orden de preferencia (si uno falla se usa el siguiente)
+GEMINI_MODELS = "gemini-3.5-flash,gemini-flash-lite-latest,gemini-flash-latest,gemini-2.5-flash"
+# Modelo de Claude (solo si PROVIDER = "claude"). Más económico: "claude-haiku-5-5".
 MODEL = "claude-opus-5-5"
 
-# La clave NO va aquí. Se guarda como secreto con:
-#   npx wrangler secret put ANTHROPIC_API_KEY
+# Las claves NO van aquí. Se guardan como secretos con:
+#   npx wrangler secret put GEMINI_API_KEY      (con PROVIDER = "gemini")
+#   npx wrangler secret put ANTHROPIC_API_KEY   (con PROVIDER = "claude")
