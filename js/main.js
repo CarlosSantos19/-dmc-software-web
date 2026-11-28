@@ -2,7 +2,7 @@
   'use strict';
 
   /* Luz sutil que sigue el cursor en las celdas de servicios */
-  document.querySelectorAll('.cell').forEach(function (el) {
+  document.querySelectorAll('.card').forEach(function (el) {
     el.addEventListener('pointermove', function (e) {
       var r = el.getBoundingClientRect();
       el.style.setProperty('--x', (e.clientX - r.left) + 'px');

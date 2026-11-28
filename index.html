@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>DMC Software | Ingeniería de software en Bogotá</title>
   <meta name="description" content="DMC SOFTWARE S.A.S. — ingeniería de software a la medida: aplicaciones web y móviles, integraciones, nube y soporte para empresas en Bogotá.">
-  <meta name="theme-color" content="#F7F8FA">
+  <meta name="theme-color" content="#070B18">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -26,6 +26,7 @@
     <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
     <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
   </defs>
 </svg>
 
@@ -41,7 +42,7 @@
       <a href="#proyectos">Proyectos</a>
       <a href="#equipo">Equipo</a>
     </nav>
-    <a class="btn btn-dark btn-sm" href="#contacto">Hablemos <svg class="i"><use href="#i-arrow"/></svg></a>
+    <a class="btn btn-glow btn-sm" href="#contacto">Hablemos <svg class="i"><use href="#i-arrow"/></svg></a>
   </div>
 </header>
 
@@ -49,37 +50,40 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero">
+    <div class="aurora" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
     <div class="hero-grid-bg" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="status"><span class="dot"></span>Disponibles para nuevos proyectos</p>
-        <h1>Ingeniería de software para empresas que <span class="accent">quieren operar mejor</span>.</h1>
-        <p class="lead">Diseñamos y construimos aplicaciones web, móviles y sistemas a la medida. Código limpio, entregas cada dos semanas y soporte directo desde Bogotá.</p>
+        <p class="status"><span class="dot"></span>Disponibles para nuevos proyectos · Bogotá</p>
+        <h1>Convertimos ideas en <span class="grad">software que impulsa</span> tu empresa.</h1>
+        <p class="lead">Aplicaciones web, móviles y sistemas a la medida. Código limpio, entregas cada dos semanas y un equipo que responde.</p>
         <div class="actions">
-          <a class="btn btn-accent" href="#contacto">Iniciar un proyecto <svg class="i"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-line" href="#servicios">Ver servicios</a>
+          <a class="btn btn-glow" href="#contacto">Iniciar un proyecto <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
         </div>
       </div>
 
-      <figure class="code-card" aria-label="Ejemplo de código: crear un pedido, emitir la factura electrónica y notificar al cliente por WhatsApp">
-        <div class="code-head">
-          <span class="dots"><i></i><i></i><i></i></span>
-          <span class="file">pedidos.service.ts</span>
-          <span class="lang">TS</span>
-        </div>
+      <figure class="code-wrap" aria-label="Ejemplo de código: crear un pedido, emitir la factura electrónica y notificar al cliente por WhatsApp">
+        <div class="code-card">
+          <div class="code-head">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="file">pedidos.service.ts</span>
+            <span class="lang">TS</span>
+          </div>
 <pre class="code"><code><span class="ln">1</span><span class="c-com">// Un pedido nuevo: se guarda, se factura y se notifica</span>
 <span class="ln">2</span><span class="c-key">export async function</span> <span class="c-fn">crearPedido</span>(cliente, items) {
 <span class="ln">3</span>  <span class="c-key">const</span> pedido = <span class="c-key">await</span> db.pedidos.<span class="c-fn">insert</span>({ cliente, items });
 <span class="ln">4</span>  <span class="c-key">await</span> facturacion.<span class="c-fn">emitir</span>(pedido);   <span class="c-com">// DIAN</span>
 <span class="ln">5</span>  <span class="c-key">await</span> whatsapp.<span class="c-fn">notificar</span>(cliente, pedido.id);
-<span class="ln">6</span>  <span class="c-key">return</span> pedido;
+<span class="ln">6</span>  <span class="c-key">return</span> pedido;<span class="caret"></span>
 <span class="ln">7</span>}</code></pre>
-        <figcaption class="code-out">
-          <span><b class="ok">✓</b> Pedido #1043 creado</span>
-          <span><b class="ok">✓</b> Factura FE-2048 emitida</span>
-          <span><b class="ok">✓</b> Cliente notificado</span>
-          <span class="ms">128 ms</span>
-        </figcaption>
+          <figcaption class="code-out">
+            <span><b class="ok">✓</b> Pedido #1043 creado</span>
+            <span><b class="ok">✓</b> Factura FE-2048 emitida</span>
+            <span><b class="ok">✓</b> Cliente notificado</span>
+            <span class="ms">128 ms</span>
+          </figcaption>
+        </div>
       </figure>
     </div>
 
@@ -98,42 +102,42 @@
     <div class="wrap">
       <header class="sec-head">
         <span class="label">01 — Servicios</span>
-        <h2>Lo que construimos</h2>
+        <h2>Lo que <span class="grad-dark">construimos</span></h2>
         <p>Tomamos el proyecto completo o la parte que necesites, desde la primera página web hasta el sistema que mueve tu operación.</p>
       </header>
-      <div class="cells">
-        <article class="cell">
-          <svg class="i"><use href="#i-layers"/></svg>
+      <div class="cards">
+        <article class="card c-blue">
+          <span class="chip"><svg class="i"><use href="#i-layers"/></svg></span>
           <h3>Software a la medida</h3>
           <p>Inventarios, ventas, citas, cartera y reportes, diseñados alrededor de tu proceso.</p>
           <span class="tags">ERP · CRM · Paneles</span>
         </article>
-        <article class="cell">
-          <svg class="i"><use href="#i-monitor"/></svg>
+        <article class="card c-cyan">
+          <span class="chip"><svg class="i"><use href="#i-monitor"/></svg></span>
           <h3>Aplicaciones web</h3>
           <p>Sitios corporativos, tiendas en línea y portales de clientes rápidos y seguros.</p>
           <span class="tags">Web · E-commerce · Portales</span>
         </article>
-        <article class="cell">
-          <svg class="i"><use href="#i-phone"/></svg>
+        <article class="card c-violet">
+          <span class="chip"><svg class="i"><use href="#i-phone"/></svg></span>
           <h3>Aplicaciones móviles</h3>
           <p>Apps Android e iOS para clientes, vendedores y equipos de campo.</p>
           <span class="tags">Android · iOS</span>
         </article>
-        <article class="cell">
-          <svg class="i"><use href="#i-link"/></svg>
+        <article class="card c-coral">
+          <span class="chip"><svg class="i"><use href="#i-link"/></svg></span>
           <h3>Integraciones</h3>
           <p>Facturación electrónica, pasarelas de pago, WhatsApp y APIs conectadas entre sí.</p>
           <span class="tags">API · DIAN · Pagos</span>
         </article>
-        <article class="cell">
-          <svg class="i"><use href="#i-shield"/></svg>
+        <article class="card c-green">
+          <span class="chip"><svg class="i"><use href="#i-shield"/></svg></span>
           <h3>Soporte y mantenimiento</h3>
           <p>Actualizaciones, monitoreo y copias de seguridad con tiempos de respuesta acordados.</p>
           <span class="tags">SLA · Backups · Monitoreo</span>
         </article>
-        <article class="cell">
-          <svg class="i"><use href="#i-cloud"/></svg>
+        <article class="card c-amber">
+          <span class="chip"><svg class="i"><use href="#i-cloud"/></svg></span>
           <h3>Nube e infraestructura</h3>
           <p>Servidores, hosting, dominios y redes configurados para crecer sin sobresaltos.</p>
           <span class="tags">AWS · Docker · Redes</span>
@@ -147,7 +151,7 @@
     <div class="wrap dark-grid">
       <div>
         <span class="label label-dark">02 — Cómo pensamos</span>
-        <h2>Software que se puede mantener, no solo entregar.</h2>
+        <h2>Software que se puede <span class="grad">mantener</span>, no solo entregar.</h2>
         <ul class="principles">
           <li><span>a.</span><div><b>El código es tuyo.</b> Repositorio, documentación y accesos se entregan al cliente.</div></li>
           <li><span>b.</span><div><b>Seguridad por defecto.</b> Roles, cifrado, copias de seguridad y Ley 1581 de datos personales.</div></li>
@@ -172,7 +176,7 @@
     <div class="wrap">
       <header class="sec-head">
         <span class="label">03 — Proceso</span>
-        <h2>De la idea a producción</h2>
+        <h2>De la idea a <span class="grad-dark">producción</span></h2>
         <p>Cada etapa tiene un entregable concreto. Sabes en qué va tu proyecto y cuánto cuesta desde el principio.</p>
       </header>
       <ol class="timeline">
@@ -190,30 +194,36 @@
     <div class="wrap">
       <header class="sec-head">
         <span class="label">04 — Proyectos</span>
-        <h2>Trabajo entregado</h2>
+        <h2>Trabajo <span class="grad-dark">entregado</span></h2>
         <p>Una selección de soluciones desarrolladas por nuestro equipo.</p>
       </header>
       <div class="projects">
         <article class="proj">
           <div class="proj-img"><img src="assets/img/proyecto-sistema.svg" alt="Ilustración de un sistema de gestión" loading="lazy" width="480" height="270"></div>
-          <div class="proj-meta"><span class="tag">Ejemplo · reemplazar</span><span class="mono">[Sector]</span></div>
-          <h3>[Nombre del proyecto 1] <svg class="i"><use href="#i-arrow-ur"/></svg></h3>
-          <p>[Qué problema resolvía y qué se construyó, en dos líneas.]</p>
-          <span class="mono stack-line">[Tecnología] · [Tecnología]</span>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag">Ejemplo · reemplazar</span><span class="mono">[Sector]</span></div>
+            <h3>[Nombre del proyecto 1] <svg class="i"><use href="#i-arrow-ur"/></svg></h3>
+            <p>[Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+            <span class="mono">[Tecnología] · [Tecnología]</span>
+          </div>
         </article>
         <article class="proj">
           <div class="proj-img"><img src="assets/img/proyecto-web.svg" alt="Ilustración de una página web corporativa" loading="lazy" width="480" height="270"></div>
-          <div class="proj-meta"><span class="tag">Ejemplo · reemplazar</span><span class="mono">[Sector]</span></div>
-          <h3>[Nombre del proyecto 2] <svg class="i"><use href="#i-arrow-ur"/></svg></h3>
-          <p>[Qué problema resolvía y qué se construyó, en dos líneas.]</p>
-          <span class="mono stack-line">[Tecnología] · [Tecnología]</span>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag">Ejemplo · reemplazar</span><span class="mono">[Sector]</span></div>
+            <h3>[Nombre del proyecto 2] <svg class="i"><use href="#i-arrow-ur"/></svg></h3>
+            <p>[Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+            <span class="mono">[Tecnología] · [Tecnología]</span>
+          </div>
         </article>
         <article class="proj">
           <div class="proj-img"><img src="assets/img/proyecto-app.svg" alt="Ilustración de una aplicación móvil" loading="lazy" width="480" height="270"></div>
-          <div class="proj-meta"><span class="tag">Ejemplo · reemplazar</span><span class="mono">[Sector]</span></div>
-          <h3>[Nombre del proyecto 3] <svg class="i"><use href="#i-arrow-ur"/></svg></h3>
-          <p>[Qué problema resolvía y qué se construyó, en dos líneas.]</p>
-          <span class="mono stack-line">[Tecnología] · [Tecnología]</span>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag">Ejemplo · reemplazar</span><span class="mono">[Sector]</span></div>
+            <h3>[Nombre del proyecto 3] <svg class="i"><use href="#i-arrow-ur"/></svg></h3>
+            <p>[Qué problema resolvía y qué se construyó, en dos líneas.]</p>
+            <span class="mono">[Tecnología] · [Tecnología]</span>
+          </div>
         </article>
       </div>
     </div>
@@ -224,23 +234,34 @@
     <div class="wrap team-grid">
       <header class="sec-head sec-head-tight">
         <span class="label">05 — Equipo</span>
-        <h2>Hablas con quien construye.</h2>
+        <h2>Hablas con quien <span class="grad-dark">construye</span>.</h2>
         <p>DMC SOFTWARE S.A.S. es una empresa bogotana de ingeniería de software. Sus tres socios participan directamente en cada proyecto.</p>
       </header>
       <ul class="people">
-        <li><span class="ini">CS</span><b>Carlos Andrés Santos Hernández</b><span class="mono">Ingeniero de Sistemas</span></li>
-        <li><span class="ini">MC</span><b>Miguel Andrés Calvo</b><span class="mono">Gerente</span></li>
-        <li><span class="ini">DC</span><b>Diego Andrés Calvo</b><span class="mono">Socio</span></li>
+        <li><span class="ini ini-1">CS</span><b>Carlos Andrés Santos Hernández</b><span class="mono">Ingeniero de Sistemas</span></li>
+        <li><span class="ini ini-2">MC</span><b>Miguel Andrés Calvo</b><span class="mono">Gerente</span></li>
+        <li><span class="ini ini-3">DC</span><b>Diego Andrés Calvo</b><span class="mono">Socio</span></li>
       </ul>
     </div>
   </section>
 
+  <!-- ============ CTA ============ -->
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>¿Tienes una idea? La convertimos en software.</h2>
+        <p>Primera reunión sin costo. Te respondemos con una propuesta clara.</p>
+      </div>
+      <a class="btn btn-white" href="#contacto">Agendar reunión <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
   <!-- ============ CONTACTO ============ -->
-  <section class="block block-soft" id="contacto">
+  <section class="block" id="contacto">
     <div class="wrap contact">
       <div class="contact-copy">
         <span class="label">06 — Contacto</span>
-        <h2>Cuéntanos qué quieres construir.</h2>
+        <h2>Cuéntanos qué quieres <span class="grad-dark">construir</span>.</h2>
         <p>Te respondemos con una primera propuesta. La reunión inicial no tiene costo.</p>
         <dl class="channels">
           <div><dt>WhatsApp</dt><dd><span class="val">321 371 5675</span><button class="copy" type="button" data-copy="3213715675" aria-label="Copiar número"><svg class="i"><use href="#i-copy"/></svg></button></dd></div>
@@ -264,7 +285,7 @@
           </select>
         </div>
         <div class="field"><label for="f-msg">Proyecto</label><textarea id="f-msg" name="mensaje" required placeholder="¿Qué quieres resolver? ¿Para cuándo?"></textarea></div>
-        <button class="btn btn-accent btn-block" type="submit">Enviar por WhatsApp <svg class="i"><use href="#i-arrow"/></svg></button>
+        <button class="btn btn-glow btn-block" type="submit">Enviar por WhatsApp <svg class="i"><use href="#i-arrow"/></svg></button>
         <p class="form-msg" id="form-msg" role="status" hidden></p>
       </form>
     </div>
