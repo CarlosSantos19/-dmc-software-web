@@ -99,38 +99,56 @@
 
   <!-- ============ BANNER ROTATIVO ============ -->
   <section class="showcase" aria-label="Lo que hacemos posible">
-    <div class="wrap">
       <div class="slider" id="slider" aria-roledescription="carrusel">
         <div class="slides" aria-live="polite">
           <article class="slide is-active" aria-roledescription="diapositiva" aria-label="1 de 3">
-            <div class="slide-copy">
-              <span class="slide-tag"><i></i>Inteligencia artificial</span>
-              <h2>IA aplicada a tu <span class="grad">negocio</span></h2>
-              <p>Asistentes virtuales que atienden a tus clientes las 24 horas, automatización de tareas repetitivas y análisis de datos para decidir mejor.</p>
-              <span class="slide-meta">Chatbots · Automatización · Análisis predictivo</span>
+            <img class="slide-bg" src="assets/img/banner-ia.jpg" alt="Equipo de trabajo con computadores portátiles en una sala de reuniones" width="1800" height="1200" fetchpriority="high">
+            <div class="wrap slide-inner">
+              <div class="slide-copy">
+                <span class="slide-tag"><i></i>Inteligencia artificial</span>
+                <h2>IA aplicada a tu <span class="grad">negocio</span></h2>
+                <p>Asistentes virtuales que atienden a tus clientes las 24 horas, automatización de tareas repetitivas y análisis de datos para decidir mejor.</p>
+                <span class="slide-meta">Chatbots · Automatización · Análisis predictivo</span>
+              </div>
+              <div class="float-card fc-ai" aria-hidden="true">
+                <div class="fc-head"><span class="fc-avatar">IA</span><b>Asistente DMC</b><span class="fc-live"></span></div>
+                <p class="bubble">¿Cuánto vendimos esta semana?</p>
+                <p class="bubble me">$12,4 M · <strong>+18%</strong> frente a la anterior</p>
+              </div>
             </div>
-            <div class="slide-media"><img src="assets/img/banner-ia.svg" alt="Ilustración de inteligencia artificial: red neuronal y asistente virtual" width="800" height="500"></div>
           </article>
           <article class="slide" aria-roledescription="diapositiva" aria-label="2 de 3">
-            <div class="slide-copy">
-              <span class="slide-tag"><i></i>Desarrollo de software</span>
-              <h2>Código limpio, escalable y <span class="grad">tuyo</span></h2>
-              <p>Construimos sistemas web y APIs con buenas prácticas, pruebas automáticas y despliegue continuo a producción.</p>
-              <span class="slide-meta">TypeScript · Node.js · Laravel · Git</span>
+            <img class="slide-bg" src="assets/img/banner-codigo.jpg" alt="Persona programando en un computador portátil con el editor de código y la terminal abiertos" width="1800" height="1200">
+            <div class="wrap slide-inner">
+              <div class="slide-copy">
+                <span class="slide-tag"><i></i>Desarrollo de software</span>
+                <h2>Código limpio, escalable y <span class="grad">tuyo</span></h2>
+                <p>Construimos sistemas web y APIs con buenas prácticas, pruebas automáticas y despliegue continuo a producción.</p>
+                <span class="slide-meta">TypeScript · Node.js · Laravel · Git</span>
+              </div>
+              <div class="float-card fc-code" aria-hidden="true">
+                <p><span class="ok">✓</span> 48 pruebas superadas</p>
+                <p><span class="ok">✓</span> Desplegado en producción</p>
+              </div>
             </div>
-            <div class="slide-media"><img src="assets/img/banner-codigo.svg" alt="Ilustración de programación: editor de código, terminal e historial de git" width="800" height="500" loading="lazy"></div>
           </article>
           <article class="slide" aria-roledescription="diapositiva" aria-label="3 de 3">
-            <div class="slide-copy">
-              <span class="slide-tag"><i></i>Aplicaciones</span>
-              <h2>Apps que tus clientes <span class="grad">disfrutan</span> usar</h2>
-              <p>Aplicaciones móviles y web intuitivas para pedidos, pagos, reservas y seguimiento en tiempo real.</p>
-              <span class="slide-meta">Android · iOS · Web · Pagos PSE</span>
+            <img class="slide-bg" src="assets/img/banner-apps.jpg" alt="Mujer sonriendo mientras usa una aplicación en su celular en la oficina" width="1800" height="1013">
+            <div class="wrap slide-inner">
+              <div class="slide-copy">
+                <span class="slide-tag"><i></i>Aplicaciones</span>
+                <h2>Apps que tus clientes <span class="grad">disfrutan</span> usar</h2>
+                <p>Aplicaciones móviles y web intuitivas para pedidos, pagos, reservas y seguimiento en tiempo real.</p>
+                <span class="slide-meta">Android · iOS · Web · Pagos PSE</span>
+              </div>
+              <div class="float-stack" aria-hidden="true">
+                <div class="float-card fc-note"><span class="fc-ico ok-bg">✓</span><div><b>Pedido entregado</b><small>#1043 · hace 2 min</small></div></div>
+                <div class="float-card fc-note"><span class="fc-ico blue-bg">$</span><div><b>Pago aprobado</b><small>$120.000 · PSE</small></div></div>
+              </div>
             </div>
-            <div class="slide-media"><img src="assets/img/banner-apps.svg" alt="Ilustración de personas usando aplicaciones en celular y tablet" width="800" height="500" loading="lazy"></div>
           </article>
         </div>
-        <div class="slider-ui">
+        <div class="wrap slider-ui-wrap"><div class="slider-ui">
           <div class="dots-nav" role="tablist" aria-label="Elegir diapositiva">
             <button type="button" role="tab" aria-selected="true" aria-label="Inteligencia artificial"><span></span></button>
             <button type="button" role="tab" aria-selected="false" aria-label="Desarrollo de software"><span></span></button>
@@ -140,9 +158,8 @@
             <button type="button" class="arrow" data-dir="-1" aria-label="Anterior"><svg class="i"><use href="#i-arrow"/></svg></button>
             <button type="button" class="arrow" data-dir="1" aria-label="Siguiente"><svg class="i"><use href="#i-arrow"/></svg></button>
           </div>
-        </div>
+        </div></div>
       </div>
-    </div>
   </section>
 
   <!-- ============ SERVICIOS ============ -->

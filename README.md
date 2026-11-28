@@ -42,3 +42,13 @@ y entrar a http://localhost:8000
 - WhatsApp / teléfono: 321 371 5675
 - Correo: DMC@gmail.com
 - Calle 6C No. 82A - 91, Arlia de Castilla, Kennedy, Bogotá D.C.
+
+## Créditos de imágenes
+
+Fotos del banner, usadas bajo la [Licencia de Unsplash](https://unsplash.com/license) (uso comercial gratuito, sin atribución obligatoria):
+
+- `assets/img/banner-ia.jpg` — Ngital, "Six colleagues collaborating around a conference table with laptops" (unsplash.com/photos/RdEFWm0N84o)
+- `assets/img/banner-codigo.jpg` — Alicia Christin Gerald, "Developer typing code on a laptop screen" (unsplash.com/photos/xaWYIbNIOdw)
+- `assets/img/banner-apps.jpg` — Vitaly Gariev, "Young woman smiling while using her smartphone at desk" (unsplash.com/photos/FCKsQCXyWDg)
+
+Logo, íconos e ilustraciones SVG: propios de DMC SOFTWARE S.A.S.
