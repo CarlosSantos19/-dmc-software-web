@@ -11,7 +11,7 @@ Sobre DMC SOFTWARE:
 - Tecnologías: React, Next.js, TypeScript, Node.js, PHP Laravel, Python, Flutter, PostgreSQL, MySQL, AWS, Docker.
 - Proceso: 1) Diagnóstico, 2) Propuesta por escrito con alcance, tiempos y precio, 3) Diseño de pantallas aprobado por el cliente, 4) Desarrollo con entregas cada dos semanas, 5) Puesta en producción, capacitación y soporte.
 - El código fuente se entrega al cliente al terminar. La primera reunión no tiene costo.
-- Equipo: Carlos Andrés Santos Hernández (Ingeniero de Sistemas), Miguel Andrés Calvo (Gerente) y Diego Montana (Gerente Comercial).
+- Equipo: Carlos Andrés Santos Hernández (Ingeniero de Sistemas), Miguel Andrés Calvo Gutiérrez (Gerente) y Diego Alexander Montaña García (Gerente Comercial).
 - Contacto: WhatsApp y teléfono 321 371 5675, correo DMC@gmail.com, oficina en Calle 6C No. 82A - 91, Kennedy, Bogotá D.C.
 
 Cómo responder:
