@@ -1,4 +1,4 @@
-# Chatbot de DMC SOFTWARE — servidor intermedio
+# Chatbot de NEXXIA ORIGIN — servidor intermedio
 
 Cloudflare Worker que recibe los mensajes del chat de la página web, los envía a la IA y devuelve la respuesta. La clave de la IA queda guardada como **secreto** en Cloudflare: nunca está en el código de la página.
 
@@ -11,7 +11,7 @@ Mientras este servidor no esté publicado, el chat de la página funciona en **m
 
 1. Cuenta gratuita en [Cloudflare](https://dash.cloudflare.com/sign-up).
 2. Clave de Gemini, creada en [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
-   Se recomienda una clave **solo para DMC**, separada de otras aplicaciones, para que no compartan cuota ni límites.
+   Se recomienda una clave **solo para NEXXIA ORIGIN**, separada de otras aplicaciones, para que no compartan cuota ni límites.
 3. Node.js instalado.
 
 ## Publicar (una sola vez)
@@ -28,7 +28,7 @@ npx wrangler deploy
 Al final aparece una dirección como:
 
 ```
-https://dmc-chatbot.<su-cuenta>.workers.dev
+https://nexxia-chatbot.<su-cuenta>.workers.dev
 ```
 
 ## Conectar la página
@@ -36,7 +36,7 @@ https://dmc-chatbot.<su-cuenta>.workers.dev
 En `js/chat.js`, línea `var CHAT_ENDPOINT = '';`, ponga la dirección terminada en `/chat`:
 
 ```js
-var CHAT_ENDPOINT = 'https://dmc-chatbot.<su-cuenta>.workers.dev/chat';
+var CHAT_ENDPOINT = 'https://nexxia-chatbot.<su-cuenta>.workers.dev/chat';
 ```
 
 Guarde, haga commit y push. El chat pasa automáticamente a responder con IA.

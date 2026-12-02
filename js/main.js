@@ -80,7 +80,7 @@
         msg.textContent = 'Escribe tu nombre y una breve descripción del proyecto.';
         return;
       }
-      var t = 'Hola DMC SOFTWARE, soy ' + nombre + (empresa ? ' de ' + empresa : '') +
+      var t = 'Hola NEXXIA ORIGIN, soy ' + nombre + (empresa ? ' de ' + empresa : '') +
               '. Me interesa: ' + form.servicio.value + '. ' + texto;
       window.open('https://wa.me/573213715675?text=' + encodeURIComponent(t), '_blank', 'noopener');
       msg.hidden = false;

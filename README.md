@@ -1,6 +1,6 @@
-# DMC SOFTWARE S.A.S. — Sitio web
+# NEXXIA ORIGIN S.A.S. — Sitio web
 
-Sitio web corporativo de **DMC SOFTWARE S.A.S.**, empresa de desarrollo de software en Bogotá D.C.
+Sitio web corporativo de **NEXXIA ORIGIN S.A.S.**, empresa de desarrollo de software en Bogotá D.C.
 
 ## Estructura
 
@@ -59,4 +59,4 @@ Fotos del banner, usadas bajo la [Licencia de Unsplash](https://unsplash.com/lic
 
 - `assets/img/proceso-celebracion.jpg` — Vitaly Gariev, "Diverse team celebrating success at office desk" (unsplash.com/photos/jPLvaZ06uy0)
 
-Logo, íconos e ilustraciones SVG: propios de DMC SOFTWARE S.A.S.
+Logo, íconos e ilustraciones SVG: propios de NEXXIA ORIGIN S.A.S.

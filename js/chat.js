@@ -1,4 +1,4 @@
-/* Asistente virtual de DMC SOFTWARE
+/* Asistente virtual de NEXXIA ORIGIN
    - Sin CHAT_ENDPOINT: modo guiado (preguntas frecuentes con botones).
    - Con CHAT_ENDPOINT (servidor en chatbot-worker/): responde con IA. */
 (function () {
@@ -71,7 +71,7 @@
     }
     return {
       a: 'Esa pregunta la responde mejor nuestro equipo. Te dejo el mensaje listo para enviarlo por WhatsApp.',
-      wa: WA + '?text=' + encodeURIComponent('Hola DMC SOFTWARE, ' + text)
+      wa: WA + '?text=' + encodeURIComponent('Hola NEXXIA ORIGIN, ' + text)
     };
   }
 
@@ -86,10 +86,10 @@
       '<svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>' +
       '<span class="chat-launch-x" aria-hidden="true">×</span>' +
     '</button>' +
-    '<section class="chat-panel" id="chat-panel" role="dialog" aria-label="Asistente virtual de DMC" hidden>' +
+    '<section class="chat-panel" id="chat-panel" role="dialog" aria-label="Asistente virtual de NEXXIA ORIGIN" hidden>' +
       '<header class="chat-head">' +
         '<span class="chat-avatar" aria-hidden="true">IA</span>' +
-        '<div><b>Asistente DMC</b><small><span class="chat-dot"></span>' + (AI ? 'En línea · responde con IA' : 'En línea') + '</small></div>' +
+        '<div><b>Asistente NEXXIA</b><small><span class="chat-dot"></span>' + (AI ? 'En línea · responde con IA' : 'En línea') + '</small></div>' +
         '<a class="chat-wa" href="' + WA + '" target="_blank" rel="noopener">WhatsApp</a>' +
       '</header>' +
       '<div class="chat-log" role="log" aria-live="polite"></div>' +
@@ -220,7 +220,7 @@
     launch.setAttribute('aria-label', isOpen ? 'Cerrar el asistente virtual' : 'Abrir el asistente virtual');
     if (isOpen && !greeted) {
       greeted = true;
-      addMsg('¡Hola! Soy el asistente de DMC SOFTWARE. ' +
+      addMsg('¡Hola! Soy el asistente de NEXXIA ORIGIN. ' +
         'Escríbeme tu pregunta o elige una opción.', 'bot');
       renderChips();
     }
